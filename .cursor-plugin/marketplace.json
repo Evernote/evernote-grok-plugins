@@ -1,0 +1,18 @@
+{
+  "name": "evernote-plugins",
+  "owner": {
+    "name": "Bending Spoons",
+    "email": "evernote-swe-function@bendingspoons.com"
+  },
+  "metadata": {
+    "description": "Evernote plugins for AI tools",
+    "version": "0.1.0"
+  },
+  "plugins": [
+    {
+      "name": "evernote",
+      "source": "./plugins/evernote",
+      "description": "Connect your Evernote account to search and edit your notes, create new ones, organize everything you've saved and bring your knowledge into every conversation."
+    }
+  ]
+}
