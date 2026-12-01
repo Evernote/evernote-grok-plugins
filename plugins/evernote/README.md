@@ -1,8 +1,37 @@
 # Evernote
 
+Cursor plugin that connects agents to [Evernote](https://evernote.com) through Evernote's official remote [Model Context Protocol](https://modelcontextprotocol.io/) server.
+
 The Evernote MCP server connects your Evernote account to your AI tools, so they can work from the notes, documents, and files you've already collected. Search across years of captured material, edit and organize what's there, and file new work straight back into your notebooks.
 
-## What you can do
+## Install
+
+1. Open **Cursor Settings → Plugins**.
+2. Search for **Evernote**.
+3. Click **Install**, then sign in when the Evernote window opens.
+
+Or run `/add-plugin evernote` in chat.
+
+## MCP
+
+```json
+{
+  "mcpServers": {
+    "evernote": {
+      "type": "http",
+      "url": "https://mcp.evernote.com/mcp"
+    }
+  }
+}
+```
+
+Auth is Evernote OAuth: on first use your client opens an Evernote sign-in window, you approve access, and the connection is saved. There are no API keys or tokens to manage. To connect a client manually, use `https://mcp.evernote.com/mcp` as the remote MCP server URL — setup instructions per client are at [dev.evernote.com/mcp](https://dev.evernote.com/mcp).
+
+## Before you connect
+
+You need an Evernote account. Free accounts include a trial of MCP access; once it ends, MCP requires a paid plan, including Teams and Enterprise. Some capabilities vary by plan, and on Business plans an administrator can restrict which scopes the integration is granted.
+
+## What agents can do
 
 - **Search by keyword or by meaning.** Use Evernote's search grammar to filter by notebook, tag, and date, or search semantically to surface notes by what they're about, even when you can't remember the words you used.
 - **Find what you never typed.** Search reaches text inside scanned documents, photos, and images, and inside transcribed audio and video — so handwritten pages, whiteboard shots, receipts, and recorded meetings are all searchable alongside your written notes. Attached files can be downloaded and new ones uploaded.
@@ -48,38 +77,9 @@ Evernote users connect an account they've often been building for years, then us
 
 - "Save this plan as a new note called 'Q4 planning' in my Work notebook."
 
-## Requirements
-
-- An Evernote account. Free accounts include a trial of MCP access; once it ends, MCP requires a paid plan, including Teams and Enterprise.
-- Sign in and authorize access on first connect — there are no API keys or tokens to manage.
-- Some capabilities vary by plan. On Business plans, an administrator can restrict which scopes the integration is granted.
-
-## Setup
-
-The plugin registers the Evernote MCP server over Streamable HTTP:
-
-```json
-{
-  "mcpServers": {
-    "evernote": {
-      "url": "https://mcp.evernote.com/mcp"
-    }
-  }
-}
-```
-
-On first use your client opens an Evernote sign-in window. Approve access and the connection is saved — there are no API keys or tokens to manage.
-
-To connect a client manually, use `https://mcp.evernote.com/mcp` as the remote MCP server URL. Setup instructions per client are at [dev.evernote.com/mcp](https://dev.evernote.com/mcp).
-
 ## Support and policies
 
 - Publisher: Evernote — [evernote.com](https://evernote.com)
 - Support: [help.evernote.com/hc/en-us/requests/new](https://help.evernote.com/hc/en-us/requests/new)
 - Privacy policy: [evernote.com/privacy/policy](https://evernote.com/privacy/policy)
 - Documentation: [dev.evernote.com/mcp](https://dev.evernote.com/mcp)
-
-## Included
-
-- `mcp.json`: the Evernote MCP server definition
-- `assets/logo.svg`: marketplace logo

@@ -1,34 +1,41 @@
-# Cursor plugin template
+# Evernote plugins
 
-Build and publish Cursor Marketplace plugins from a single repo.
+Cursor plugin marketplace for Evernote. Plugins here connect agents to Evernote through Evernote's official remote [Model Context Protocol](https://modelcontextprotocol.io/) server, so they can search, read, and edit notes, attachments, and tasks.
 
-Two starter plugins are included:
+## Plugins
 
-- **starter-simple**: rules and skills only
-- **starter-advanced**: rules, skills, agents, commands, hooks, MCP, and scripts
+| Plugin | What it does |
+| --- | --- |
+| [`evernote`](plugins/evernote) | Connect your Evernote account to search and edit your notes, create new ones, organize everything you've saved and bring your knowledge into every conversation. |
 
-## Getting started
+## Use this marketplace
 
-[Use this template](https://github.com/cursor/plugin-template/generate) to create a new repository, then customize:
+The marketplace manifest is [`.cursor-plugin/marketplace.json`](.cursor-plugin/marketplace.json). Each entry maps a plugin name to its folder under `plugins/`:
 
-1. `.cursor-plugin/marketplace.json`: set marketplace `name`, `owner`, and `metadata`.
-2. `plugins/*/.cursor-plugin/plugin.json`: set `name` (lowercase kebab-case), `displayName`, `author`, `description`, `keywords`, `license`, and `version`.
-3. Replace placeholder rules, skills, agents, commands, hooks, scripts, and logos.
+```json
+{
+  "name": "evernote",
+  "source": "./plugins/evernote",
+  "description": "Connect your Evernote account to search and edit your notes…"
+}
+```
 
-To add more plugins, see `docs/add-a-plugin.md`.
+## Add a plugin
 
-## Single plugin vs multi-plugin
+A plugin folder follows the layout used by [`cursor/plugins`](https://github.com/cursor/plugins):
 
-This template defaults to **multi-plugin** (multiple plugins in one repo).
+```
+plugins/<name>/
+├── .cursor-plugin/plugin.json   # name, displayName, description, author, logo, keywords, category, tags
+├── mcp.json                     # MCP servers, if any
+├── README.md                    # install, auth, and what the agent can do
+├── CHANGELOG.md                 # notable changes, newest first
+├── LICENSE
+└── assets/logo.png              # relative path, referenced from plugin.json
+```
 
-For a **single plugin**, move your plugin folder contents to the repository root, keep one `.cursor-plugin/plugin.json`, and remove `.cursor-plugin/marketplace.json`.
+Then add the plugin to `.cursor-plugin/marketplace.json`. Plugin and marketplace manifests follow the schemas in [`cursor/plugins/schemas`](https://github.com/cursor/plugins/tree/main/schemas) — both reject unknown fields, so check a new manifest against `plugin.schema.json` before opening a PR.
 
-## Submission checklist
+## License
 
-- Each plugin has a valid `.cursor-plugin/plugin.json`.
-- Plugin names are unique, lowercase, and kebab-case.
-- `.cursor-plugin/marketplace.json` entries map to real plugin folders.
-- All frontmatter metadata is present in rule, skill, agent, and command files.
-- Logos are committed and referenced with relative paths.
-- `node scripts/validate-template.mjs` passes.
-- Repository link is ready for submission to the Cursor team (Slack or `kniparko@anysphere.com`).
+MIT. See each plugin's `LICENSE`.
