@@ -26,17 +26,6 @@
     "mcp"
   ],
   "category": "integrations",
-  "tags": [
-    "evernote",
-    "notes",
-    "note-taking",
-    "search",
-    "semantic-search",
-    "tasks",
-    "attachments",
-    "ocr",
-    "productivity",
-    "mcp"
-  ],
+  "tags": ["evernote", "notes", "search", "mcp"],
   "mcpServers": "./mcp.json"
 }
