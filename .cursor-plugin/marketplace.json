@@ -12,7 +12,7 @@
     {
       "name": "evernote",
       "source": "./plugins/evernote",
-      "description": "Search, read, and edit your notes, attachments, and tasks."
+      "description": "Connect your Evernote account to search and edit your notes, create new ones, organize everything you've saved and bring your knowledge into every conversation."
     }
   ]
 }

@@ -5,7 +5,7 @@
   "minClientVersions": {
     "cursor": "3.13.0"
   },
-  "description": "Search, read, and edit your notes, attachments, and tasks.",
+  "description": "Connect your Evernote account to search and edit your notes, create new ones, organize everything you've saved and bring your knowledge into every conversation.",
   "author": {
     "name": "Evernote",
     "email": "evernote-swe-function@bendingspoons.com"
@@ -22,9 +22,10 @@
     "ocr",
     "tasks",
     "attachments",
+    "productivity",
     "mcp"
   ],
   "category": "integrations",
-  "tags": ["evernote", "notes", "search", "tasks", "mcp"],
+  "tags": ["evernote", "notes", "search", "tasks", "productivity", "mcp"],
   "mcpServers": "./mcp.json"
 }

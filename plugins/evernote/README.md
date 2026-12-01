@@ -12,6 +12,48 @@ The Evernote MCP server connects your Evernote account to your AI tools, so they
 
 Everything happens inside your own account, under your existing permissions.
 
+## Try asking
+
+Evernote users connect an account they've often been building for years, then use it as the source their AI works from and the place its output lands.
+
+**Find things you can't quite remember** — search by keyword, notebook, tag, or date, or semantically when you only recall the gist.
+
+- "Find my notes about the ACME company onboarding and summarize what we agreed."
+- "I wrote something about pricing objections a while back but I don't remember what I called it, find it."
+
+**Search what you captured but never typed** — scanned documents, photos, handwriting, and transcribed audio and video are all searchable.
+
+- "Find the receipt I scanned for the monitor and tell me what I paid."
+- "What did we actually agree in the recorded client call last month?"
+
+**Clean up and extend existing notes** — restructure rough capture into something usable, in place.
+
+- "Turn my raw meeting notes from Tuesday into a structured summary with headings and owners."
+- "Add the decisions from this conversation to my Q4 planning note."
+
+**Synthesise across a notebook or tag** — read widely and surface themes, decisions, and open threads.
+
+- "Read everything tagged #interviews and tell me which themes come up most often."
+
+**Organize what's piled up** — move notes into the right notebooks, retag in bulk, tidy your tag tree.
+
+- "Move everything tagged #2025-planning into my Archive notebook."
+
+**Track tasks where the context lives** — create and update tasks inside the notes they belong to.
+
+- "Add a task to my project note to follow up with the vendor by Friday."
+- "What tasks are assigned to me and due this week?"
+
+**Capture new work back into Evernote** — save the result of a conversation as a real note.
+
+- "Save this plan as a new note called 'Q4 planning' in my Work notebook."
+
+## Requirements
+
+- An Evernote account. Free accounts include a trial of MCP access; once it ends, MCP requires a paid plan, including Teams and Enterprise.
+- Sign in and authorize access on first connect — there are no API keys or tokens to manage.
+- Some capabilities vary by plan. On Business plans, an administrator can restrict which scopes the integration is granted.
+
 ## Setup
 
 The plugin registers the Evernote MCP server over Streamable HTTP:
@@ -29,6 +71,13 @@ The plugin registers the Evernote MCP server over Streamable HTTP:
 On first use your client opens an Evernote sign-in window. Approve access and the connection is saved — there are no API keys or tokens to manage.
 
 To connect a client manually, use `https://mcp.evernote.com/mcp` as the remote MCP server URL. Setup instructions per client are at [dev.evernote.com/mcp](https://dev.evernote.com/mcp).
+
+## Support and policies
+
+- Publisher: Evernote — [evernote.com](https://evernote.com)
+- Support: [help.evernote.com/hc/en-us/requests/new](https://help.evernote.com/hc/en-us/requests/new)
+- Privacy policy: [evernote.com/privacy/policy](https://evernote.com/privacy/policy)
+- Documentation: [dev.evernote.com/mcp](https://dev.evernote.com/mcp)
 
 ## Included
 
